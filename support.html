@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planet Fall Merge Support</title>
+  <style>
+    :root {
+      --bg: #09111d;
+      --panel: rgba(15, 24, 38, 0.84);
+      --panel-border: rgba(255, 255, 255, 0.08);
+      --text: #f4f7fb;
+      --muted: #a7b4c8;
+      --accent: #f7dc63;
+      --accent-2: #58d7ff;
+      --button: #172338;
+      --button-border: rgba(255, 255, 255, 0.12);
+      --shadow: 0 24px 80px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(88, 215, 255, 0.16), transparent 28%),
+        radial-gradient(circle at top right, rgba(247, 220, 99, 0.18), transparent 24%),
+        linear-gradient(180deg, #0a1320 0%, var(--bg) 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .shell {
+      width: min(100%, 920px);
+      display: grid;
+      gap: 24px;
+    }
+
+    .hero,
+    .card {
+      background: var(--panel);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--panel-border);
+      border-radius: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .hero {
+      padding: 34px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: auto -60px -60px auto;
+      width: 220px;
+      height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(88, 215, 255, 0.26), transparent 68%);
+      pointer-events: none;
+    }
+
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      line-height: 1.04;
+      letter-spacing: -0.04em;
+    }
+
+    .subtitle {
+      max-width: 680px;
+      margin: 16px 0 0;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.15rem);
+      line-height: 1.7;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      padding: 24px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+    }
+
+    p,
+    li {
+      color: var(--muted);
+      line-height: 1.75;
+      font-size: 0.98rem;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    .mail-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 16px;
+      padding: 14px 18px;
+      background: var(--button);
+      border: 1px solid var(--button-border);
+      border-radius: 16px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.92rem;
+      padding-bottom: 8px;
+    }
+
+    .planet-row {
+      display: flex;
+      gap: 14px;
+      margin-top: 22px;
+      flex-wrap: wrap;
+    }
+
+    .planet {
+      width: 58px;
+      height: 58px;
+      border-radius: 50%;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      box-shadow: inset -10px -10px 24px rgba(0, 0, 0, 0.22);
+    }
+
+    .planet.a { background: linear-gradient(145deg, #ff8269, #a62e5d); }
+    .planet.b { background: linear-gradient(145deg, #62d5ff, #3158ff); }
+    .planet.c { background: linear-gradient(145deg, #9fffa8, #179b72); }
+
+    @media (max-width: 640px) {
+      .hero,
+      .card {
+        border-radius: 22px;
+      }
+
+      .hero,
+      .card {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">Planet Fall Merge</p>
+      <h1>Support</h1>
+      <p class="subtitle">
+        Need help with Planet Fall Merge? Reach out for bug reports, gameplay issues,
+        language problems, or general feedback. We read every message and do our best
+        to respond as quickly as possible.
+      </p>
+      <div class="planet-row" aria-hidden="true">
+        <div class="planet a"></div>
+        <div class="planet b"></div>
+        <div class="planet c"></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Contact</h2>
+        <p>
+          For support, bug reports, and business questions, please contact:
+        </p>
+        <a class="mail-box" href="mailto:alperenkolat@outlook.com?subject=Planet%20Fall%20Merge%20Support">
+          alperenkolat@outlook.com
+        </a>
+      </article>
+
+      <article class="card">
+        <h2>Helpful Details</h2>
+        <p>
+          When you contact support, it helps if you include:
+        </p>
+        <ul>
+          <li>Your device model and iOS version</li>
+          <li>A short description of the problem</li>
+          <li>The language you are using in the app</li>
+          <li>A screenshot or screen recording, if possible</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h2>Topics We Can Help With</h2>
+        <ul>
+          <li>Gameplay bugs and physics issues</li>
+          <li>Game Center or leaderboard problems</li>
+          <li>Language and localization mistakes</li>
+          <li>Feedback, balance suggestions, and polish ideas</li>
+        </ul>
+      </article>
+    </section>
+
+    <p class="footer">Last updated: April 10, 2026</p>
+  </main>
+</body>
+</html>
